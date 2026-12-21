@@ -1,0 +1,15 @@
+# Rally Bilverksted AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Gressvik
+- E-post: post@rallybilverksted.no
+- Telefon: 907 41 988
+
+## Tjenester
+
+- Reparasjoner: Har bilen fått en feil, en ny lyd eller en varsellampe som lyser? Vi finner årsaken og utbedrer den.
+- Vedlikehold: Vedlikehold av bil og andre motorvogner, så de holder seg i god stand over tid.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
